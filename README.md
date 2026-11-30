@@ -35,8 +35,8 @@ The analysis takes about two minutes, mostly the random forest grid search.
 
 ## Outputs
 
-Running `msft_analysis.py` creates the `figures/` folder and every file in `outputs/`.
-The summary outputs are committed here; the five figures also appear in the report.
+Running `msft_analysis.py` recreates the `figures/` folder and every file in `outputs/`.
+The five figures and the summary outputs are committed here.
 
 | Path | Contents |
 | --- | --- |
@@ -46,7 +46,11 @@ The summary outputs are committed here; the five figures also appear in the repo
 | `outputs/a2_sample_dataset.csv` | First and last five rows of the modelling dataset |
 | `outputs/a7_rf_cv_results.csv` | Random forest grid search results |
 | `outputs/a7_quarterly_mae.csv` | Test MAE by quarter |
-| `figures/*.png` | A1, A2, A5 and A7 charts (created on run) |
+| `figures/a1_price_series.png` | A1 five year price chart with volatility |
+| `figures/a2_indicators.png` | A2 price with MA20, EMA20, MA50 and RSI14 |
+| `figures/a5_lr_vs_actual.png` | A5 linear regression vs actual, 2025 |
+| `figures/a7_rf_vs_actual.png` | A7 random forest vs actual, 2025 |
+| `figures/a7_all_models.png` | A7 all models on the same test period |
 | `outputs/model_dataset.csv`, `outputs/test_predictions.csv` | Full dataset and daily test predictions (created on run) |
 
 ## Reproducibility
