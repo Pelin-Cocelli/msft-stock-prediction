@@ -1,0 +1,6 @@
+,MAE,RMSE,R2
+Naive baseline,4.4716,6.4727,0.9836
+"Linear regression (MA20, MA50)",11.5591,15.252,0.9088
+"Random forest (tuned, 4 features)",41.8035,50.7781,-0.0109
+"Random forest (default, 4 features)",42.0626,51.0259,-0.0208
+Linear regression (4 features),5.8697,8.1305,0.9741

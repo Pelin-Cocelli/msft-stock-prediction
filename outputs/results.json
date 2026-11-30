@@ -1,0 +1,243 @@
+{
+  "data": {
+    "rows_in_file": 1255,
+    "duplicate_dates_removed": 0,
+    "missing_price_rows_dropped": 0,
+    "trading_days_used": 1255,
+    "first_date": "2021-01-04",
+    "last_date": "2025-12-31",
+    "weekday_exchange_holidays": 48,
+    "dividend_events": 20,
+    "split_events": 0,
+    "adj_close_over_close_first_day": 0.9517,
+    "adj_close_over_close_last_day": 0.9918
+  },
+  "A1": {
+    "start_price": 207.16522216796875,
+    "end_price": 479.64459228515625,
+    "total_return_pct": 131.5275639731954,
+    "peak_price": 536.6098022460938,
+    "peak_date": "2025-10-28",
+    "trough_price": 201.9882049560547,
+    "trough_date": "2021-01-06",
+    "max_drawdown_pct": -37.14847046139749,
+    "max_drawdown_from": "2021-11-19",
+    "max_drawdown_to": "2022-11-03",
+    "largest_daily_rise_pct": 10.133670096272862,
+    "largest_daily_rise_date": "2025-04-09",
+    "largest_daily_fall_pct": -7.715639515320727,
+    "largest_daily_fall_date": "2022-10-26",
+    "overall_ann_vol_pct": 25.71431686501764,
+    "yearly": [
+      {
+        "year": 2021,
+        "first": 207.16522216796875,
+        "last": 322.7425537109375,
+        "min": 201.9882049560547,
+        "max": 329.25830078125,
+        "return_pct": 55.8,
+        "ann_vol_pct": 21.0
+      },
+      {
+        "year": 2022,
+        "first": 321.2359313964844,
+        "last": 232.29476928710935,
+        "min": 206.94387817382807,
+        "max": 321.2359313964844,
+        "return_pct": -27.7,
+        "ann_vol_pct": 35.3
+      },
+      {
+        "year": 2023,
+        "first": 232.062255859375,
+        "last": 367.469970703125,
+        "min": 215.3341522216797,
+        "max": 373.9783020019531,
+        "return_pct": 58.3,
+        "ann_vol_pct": 25.1
+      },
+      {
+        "year": 2024,
+        "first": 362.4177856445313,
+        "last": 414.97406005859375,
+        "min": 359.3689270019531,
+        "max": 458.5748291015625,
+        "return_pct": 14.5,
+        "ann_vol_pct": 20.0
+      },
+      {
+        "year": 2025,
+        "first": 412.0992736816406,
+        "last": 479.64459228515625,
+        "min": 349.7704162597656,
+        "max": 536.6098022460938,
+        "return_pct": 16.4,
+        "ann_vol_pct": 24.3
+      }
+    ]
+  },
+  "A2_validation": {
+    "ma20_last_row_abs_diff_vs_manual_mean": 0.0,
+    "ema20_max_relative_gap_vs_pandas_last_250_rows": 0.0,
+    "rsi_all_between_0_and_100": true
+  },
+  "A2_rows": {
+    "rows_before_dropping": 1255,
+    "rows_dropped_warmup": 49,
+    "rows_dropped_no_target": 1,
+    "rows_in_model_dataset": 1205,
+    "first_model_date": "2021-03-16",
+    "last_model_date": "2025-12-30"
+  },
+  "A3": {
+    "split_rule": "train if target date on or before 31 Dec 2024, test if target date in 2025",
+    "train_rows": 955,
+    "test_rows": 250,
+    "train_share_pct": 79.3,
+    "train_feature_dates": [
+      "2021-03-16",
+      "2024-12-30"
+    ],
+    "train_target_dates": [
+      "2021-03-17",
+      "2024-12-31"
+    ],
+    "test_feature_dates": [
+      "2024-12-31",
+      "2025-12-30"
+    ],
+    "test_target_dates": [
+      "2025-01-02",
+      "2025-12-31"
+    ],
+    "seed": 42,
+    "train_price_max": 458.5748291015625,
+    "test_price_max": 536.6098022460938,
+    "test_days_above_train_max": 145
+  },
+  "A5": {
+    "linear_regression_test": {
+      "MAE": 11.559096058105565,
+      "RMSE": 15.25199483228505,
+      "R2": 0.9087944678748053
+    },
+    "naive_baseline_test": {
+      "MAE": 4.47160400390625,
+      "RMSE": 6.472736254971733,
+      "R2": 0.9835735504225459
+    },
+    "linear_regression_train": {
+      "MAE": 9.460781411666746,
+      "RMSE": 11.524365016691789,
+      "R2": 0.9708999398111824
+    },
+    "lr_direction_accuracy": 0.468,
+    "lr_mean_error_pred_minus_actual": -0.8873875558320455,
+    "test_mean_price": 459.0248563232422
+  },
+  "A6": {
+    "intercept_alpha": 4.29175507081618,
+    "beta_MA20": 1.2519663405344068,
+    "beta_MA50": -0.260967483019468,
+    "beta_sum": 0.9909988575149389,
+    "corr_MA20_MA50_train": 0.9889121825743103,
+    "first_half": {
+      "dates": [
+        "2021-03-16",
+        "2023-02-03"
+      ],
+      "intercept_alpha": 23.18502356932302,
+      "beta_MA20": 1.2463641599286102,
+      "beta_MA50": -0.33304089301423856
+    },
+    "second_half": {
+      "dates": [
+        "2023-02-06",
+        "2024-12-30"
+      ],
+      "intercept_alpha": 18.787454189305492,
+      "beta_MA20": 1.0736712978496366,
+      "beta_MA50": -0.11599313835098644
+    }
+  },
+  "A7": {
+    "best_params": {
+      "max_depth": null,
+      "max_features": 1.0,
+      "min_samples_leaf": 5,
+      "n_estimators": 200
+    },
+    "best_cv_MAE": 18.714022059953642,
+    "cv_folds": 5,
+    "grid_size": 36,
+    "random_forest_test": {
+      "MAE": 41.803533824726735,
+      "RMSE": 50.77806435118029,
+      "R2": -0.010927861233657188
+    },
+    "random_forest_train": {
+      "MAE": 2.903244746765855,
+      "RMSE": 3.845378051784219,
+      "R2": 0.9967600525767163
+    },
+    "random_forest_default_test": {
+      "MAE": 42.06261126953125,
+      "RMSE": 51.02587291784066,
+      "R2": -0.02081905644204518
+    },
+    "lr_four_features_test": {
+      "MAE": 5.869748440711702,
+      "RMSE": 8.130508257051913,
+      "R2": 0.9740818933253103
+    },
+    "rf_direction_accuracy": 0.472,
+    "rf_max_prediction": 450.04326992469845,
+    "train_target_max": 458.5748291015625,
+    "feature_importance": {
+      "MA20": 0.13675186567358955,
+      "EMA20": 0.8380422091839942,
+      "MA50": 0.009906938727956695,
+      "RSI14": 0.015298986414459608
+    },
+    "mae_when_price_above_train_max": {
+      "naive": 4.02,
+      "linear_regression": 8.87,
+      "random_forest": 62.64
+    },
+    "mae_when_price_within_train_range": {
+      "naive": 5.1,
+      "linear_regression": 15.27,
+      "random_forest": 13.03
+    },
+    "quarterly_mae": {
+      "2025Q1": {
+        "naive": 4.68,
+        "linear_regression": 11.52,
+        "random_forest": 8.66
+      },
+      "2025Q2": {
+        "naive": 4.99,
+        "linear_regression": 16.63,
+        "random_forest": 20.98
+      },
+      "2025Q3": {
+        "naive": 3.78,
+        "linear_regression": 8.37,
+        "random_forest": 66.58
+      },
+      "2025Q4": {
+        "naive": 4.46,
+        "linear_regression": 9.87,
+        "random_forest": 68.28
+      }
+    }
+  },
+  "environment": {
+    "python": "3.13.18",
+    "pandas": "3.0.5",
+    "numpy": "2.5.3",
+    "scikit_learn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "seed": 42
+  }
+}
