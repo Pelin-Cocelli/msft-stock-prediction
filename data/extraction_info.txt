@@ -1,0 +1,11 @@
+Source: Yahoo Finance chart API (query1.finance.yahoo.com/v8/finance/chart/MSFT), daily interval, adjusted close included
+Ticker: MSFT (NASDAQ, prices in USD, exchange timezone America/New_York)
+Extraction date: 30 November 2026
+Requested range: 1 January 2021 to 31 December 2025 (five complete calendar years)
+Rows: 1255 trading days
+First date: 2021-01-04
+Last date: 2025-12-31
+Missing price values: 0
+Dividend events in range: 20
+Stock split events in range: 0
+Price field used for modelling: Adj Close (adjusted for dividends and splits)
